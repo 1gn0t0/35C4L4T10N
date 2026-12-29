@@ -1,0 +1,1056 @@
+{
+ "schemaVersion": 1,
+ "canvas": {
+  "w": 1280,
+  "h": 720
+ },
+ "sprites": {
+  "button_menu_disabled": "ui/button_menu_disabled.webp",
+  "band_down": "ui/band_down.webp",
+  "button_menu_small_default": "ui/button_menu_small_default.webp",
+  "button_menu_small_on": "ui/button_menu_small_on.webp",
+  "icon_return": "ui/icon_return.webp",
+  "log_background": "ui/log_background.webp",
+  "icon_log": "ui/icon_log.webp",
+  "icon_auto": "ui/icon_auto.webp",
+  "message_decoration_L": "ui/message_decoration_L.webp",
+  "message_decoration_R": "ui/message_decoration_R.webp",
+  "button_menu_default": "ui/button_menu_default.webp",
+  "message_00": "ui/message_00.webp",
+  "menu_base": "ui/menu_base.webp",
+  "button_menu_down": "ui/button_menu_down.webp",
+  "icon_sceneskip": "ui/icon_sceneskip.webp",
+  "message_event_01": "ui/message_event_01.webp",
+  "icon_option": "ui/icon_option.webp",
+  "button_menu_small_down": "ui/button_menu_small_down.webp",
+  "icon_skip": "ui/icon_skip.webp",
+  "band_up": "ui/band_up.webp",
+  "button_menu_on": "ui/button_menu_on.webp",
+  "message_mark_white_0": "ui/message_mark_white_0.webp",
+  "fukidashi_l": "ui/fukidashi_l.webp",
+  "button_menu_small_disabled": "ui/button_menu_small_disabled.webp",
+  "button_menu_small_select": "ui/button_menu_small_select.webp",
+  "message_mark_black_0": "ui/message_mark_black_0.webp",
+  "icon_erase": "ui/icon_erase.webp",
+  "message_event_00": "ui/message_event_00.webp",
+  "log_message": "ui/log_message.webp",
+  "message_01": "ui/message_01.webp",
+  "message_mark_white_1": "ui/message_mark_white_1.webp",
+  "message_mark_black_1": "ui/message_mark_black_1.webp",
+  "keywait": "ui/keywait.webp",
+  "auto_mark": "ui/auto_mark.webp",
+  "skip_mark": "ui/skip_mark.webp",
+  "wipe_left": "ui/wipe_left.webp",
+  "wipe_right": "ui/wipe_right.webp",
+  "wipe_top": "ui/wipe_top.webp",
+  "wipe_bottom": "ui/wipe_bottom.webp"
+ },
+ "nodes": {
+  "MessageWindow": {
+   "rect": [
+    0.0,
+    0.0,
+    1280.0,
+    720.0
+   ],
+   "anchor": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "children": {
+    "window": {
+     "rect": [
+      181.5,
+      520.0,
+      857.0,
+      190.0
+     ],
+     "anchor": [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "pivot": [
+      0.5,
+      0.0
+     ],
+     "children": {
+      "decorationL": {
+       "rect": [
+        187.0,
+        519.5,
+        186.0,
+        31.0
+       ],
+       "anchor": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "pivot": [
+        0.5,
+        0.5
+       ]
+      },
+      "decorationR": {
+       "rect": [
+        803.5,
+        676.5,
+        233.0,
+        29.0
+       ],
+       "anchor": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "pivot": [
+        0.5,
+        0.5
+       ]
+      }
+     }
+    },
+    "TextVoice": {
+     "rect": [
+      599.6,
+      528.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextVoiceMark": {
+     "rect": [
+      571.1,
+      528.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextName": {
+     "rect": [
+      233.4,
+      528.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextMessage": {
+     "rect": [
+      270.0,
+      580.0,
+      650.0,
+      100.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "KeyWait": {
+     "rect": [
+      925.0,
+      645.0,
+      30.0,
+      30.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "DoWritingWindow": {
+   "rect": [
+    0.0,
+    0.0,
+    1280.0,
+    720.0
+   ],
+   "anchor": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "children": {
+    "window": {
+     "rect": [
+      181.5,
+      520.0,
+      857.0,
+      190.0
+     ],
+     "anchor": [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "pivot": [
+      0.5,
+      0.0
+     ],
+     "children": {
+      "decorationL": {
+       "rect": [
+        187.0,
+        553.5,
+        186.0,
+        31.0
+       ],
+       "anchor": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "pivot": [
+        0.5,
+        0.5
+       ]
+      },
+      "decorationR": {
+       "rect": [
+        803.5,
+        676.5,
+        233.0,
+        29.0
+       ],
+       "anchor": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "pivot": [
+        0.5,
+        0.5
+       ]
+      }
+     }
+    },
+    "TextVoice": {
+     "rect": [
+      599.6,
+      528.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextVoiceMark": {
+     "rect": [
+      571.1,
+      528.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextMessage": {
+     "rect": [
+      270.0,
+      580.0,
+      650.0,
+      100.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "KeyWait": {
+     "rect": [
+      925.0,
+      645.0,
+      30.0,
+      30.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "EventMessageWindow": {
+   "rect": [
+    0.0,
+    0.0,
+    1280.0,
+    720.0
+   ],
+   "anchor": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "children": {
+    "window": {
+     "rect": [
+      1.5,
+      560.0,
+      1277.0,
+      160.0
+     ],
+     "anchor": [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "pivot": [
+      0.5,
+      0.0
+     ],
+     "children": {
+      "decorationL": {
+       "rect": [
+        216.0,
+        553.5,
+        186.0,
+        31.0
+       ],
+       "anchor": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+       ],
+       "pivot": [
+        0.5,
+        0.5
+       ]
+      }
+     }
+    },
+    "TextVoiceMark": {
+     "rect": [
+      599.1,
+      563.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextVoice": {
+     "rect": [
+      626.7,
+      561.0,
+      355.9,
+      36.1
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextName": {
+     "rect": [
+      267.1,
+      558.0,
+      355.9,
+      36.1
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextMessage": {
+     "rect": [
+      305.0,
+      610.0,
+      650.0,
+      100.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "KeyWait": {
+     "rect": [
+      985.0,
+      675.0,
+      30.0,
+      30.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "EventDoWritingWindow": {
+   "rect": [
+    0.0,
+    0.0,
+    1280.0,
+    720.0
+   ],
+   "anchor": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "children": {
+    "window": {
+     "rect": [
+      1.5,
+      560.0,
+      1277.0,
+      160.0
+     ],
+     "anchor": [
+      0.5,
+      0.0,
+      0.5,
+      0.0
+     ],
+     "pivot": [
+      0.5,
+      0.0
+     ]
+    },
+    "TextVoiceMark": {
+     "rect": [
+      599.1,
+      563.8,
+      353.1,
+      30.4
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextVoice": {
+     "rect": [
+      626.6,
+      561.0,
+      355.9,
+      36.1
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "TextMessage": {
+     "rect": [
+      305.0,
+      610.0,
+      650.0,
+      100.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    },
+    "KeyWait": {
+     "rect": [
+      985.0,
+      675.0,
+      30.0,
+      30.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "ADVMenu": {
+   "rect": [
+    1280.0,
+    0.0,
+    179.0,
+    720.0
+   ],
+   "anchor": [
+    1.0,
+    0.5,
+    1.0,
+    0.5
+   ],
+   "pivot": [
+    0.0,
+    0.5
+   ],
+   "children": {
+    "MainMenuPanel": {
+     "rect": [
+      0.0,
+      0.0,
+      1280.0,
+      720.0
+     ],
+     "anchor": [
+      0.0,
+      0.5,
+      0.0,
+      0.5
+     ],
+     "pivot": [
+      1.0,
+      0.5
+     ]
+    },
+    "MainMenuButton": {
+     "rect": [
+      1171.0,
+      624.0,
+      109.0,
+      93.0
+     ],
+     "anchor": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "pivot": [
+      0.0,
+      0.5
+     ]
+    },
+    "MainMenuItemManager": {
+     "rect": [
+      1369.0,
+      0.0,
+      1.0,
+      1.0
+     ],
+     "anchor": [
+      0.5,
+      1.0,
+      0.5,
+      1.0
+     ],
+     "pivot": [
+      0.5,
+      1.0
+     ],
+     "children": {
+      "Option": {
+       "rect": [
+        1294.0,
+        326.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          326.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      },
+      "Sceneskip": {
+       "rect": [
+        1294.0,
+        392.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          392.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      },
+      "Skip": {
+       "rect": [
+        1294.0,
+        458.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          458.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      },
+      "Auto": {
+       "rect": [
+        1294.0,
+        524.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          524.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      },
+      "Erase": {
+       "rect": [
+        1294.0,
+        590.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          590.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      },
+      "Log": {
+       "rect": [
+        1294.0,
+        656.0,
+        151.0,
+        61.0
+       ],
+       "anchor": [
+        0.5,
+        1.0,
+        0.5,
+        1.0
+       ],
+       "pivot": [
+        0.5,
+        1.0
+       ],
+       "children": {
+        "Icon": {
+         "rect": [
+          1294.0,
+          656.0,
+          151.0,
+          61.0
+         ],
+         "anchor": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+         ],
+         "pivot": [
+          0.5,
+          0.5
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "AdvLogPanel": {
+   "rect": [
+    163.0,
+    286.5,
+    674.0,
+    147.0
+   ],
+   "anchor": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pivot": [
+    0.0,
+    0.5
+   ],
+   "children": {
+    "TextVoiceMark": {
+     "rect": [
+      538.0,
+      286.0,
+      32.0,
+      32.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.0,
+      0.5
+     ]
+    },
+    "TextVoice": {
+     "rect": [
+      564.0,
+      286.0,
+      236.0,
+      32.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.0,
+      0.5
+     ]
+    },
+    "TextName": {
+     "rect": [
+      170.0,
+      286.0,
+      390.0,
+      32.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.0,
+      0.5
+     ]
+    },
+    "TextMessage": {
+     "rect": [
+      163.0,
+      330.5,
+      720.0,
+      102.0
+     ],
+     "anchor": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  },
+  "Place": {
+   "rect": [
+    0.0,
+    328.5,
+    1280.0,
+    63.0
+   ],
+   "anchor": [
+    0.5,
+    0.5,
+    0.5,
+    0.5
+   ],
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "children": {
+    "Text (TMP)": {
+     "rect": [
+      0.0,
+      329.5,
+      1280.0,
+      55.0
+     ],
+     "anchor": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+     ],
+     "pivot": [
+      0.5,
+      0.5
+     ]
+    }
+   }
+  }
+ }
+}

@@ -4,42 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>超昂大戦エスカレーションヒロインズ</title>
-<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==">
-<style>
-  @font-face {
-    font-family: 'DFUD';
-    src: url('./assets/fonts/DFUDGothicPro6N-W6.otf') format('opentype');
-    font-display: block;
-  }
-  html, body {
-    margin: 0;
-    height: 100%;
-    background: #000;
-    overflow: hidden;
-    -webkit-user-select: none;
-    user-select: none;
-    touch-action: none;
-  }
-  #stage {
-    position: fixed;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    background: #000;
-    overflow: hidden;
-  }
-  canvas {
-    display: block;
-    width: 1280px;
-    height: 720px;
-    background: #000;
-    cursor: pointer;
-    image-rendering: auto;
-  }
-</style>
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/ui/app_icon_192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<div id="stage"><canvas id="screen" width="1280" height="720"></canvas></div>
-<script type="module" src="./src/main.js"></script>
+<div id="gate">
+  <form id="gate-form" autocomplete="off">
+    <h1>Escalation Heroines CG</h1>
+    <p class="sub">Esta página está protegida</p>
+    <input id="gate-pw" type="password" placeholder="Contraseña" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button type="submit">Entrar</button>
+    <p id="gate-msg" role="status"></p>
+  </form>
+</div>
+<div id="stage"><div id="wrap"><canvas id="screen" width="1280" height="720"></canvas><div id="tr" lang="ja">超昂大戦エスカレーションヒロインズ</div><div id="tr-name" lang="ja"></div></div></div>
+<script type="module" src="./app.js"></script>
 </body>
 </html>
